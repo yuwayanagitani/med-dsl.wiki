@@ -1,0 +1,1 @@
+Research prototype. Author-side verification only; no independent review. Not for clinical use. Copyright (c) 2026 yuwayanagitani. All rights reserved (view only). See [Reading guide and rights](Reading-Guide-and-Rights).
